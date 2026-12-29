@@ -46,7 +46,7 @@
 
 <div align="center">
 <h2 align="center">⭐ <i>Star History</i> ⭐</h2>
-  <a href="https://starchart.cc/Nuyoahwjl/HUST-CS">
+  <a href="https://my-starchart.vercel.app/Nuyoahwjl/HUST-CS">
      <img width="600" alt="Star History Chart" src="https://my-starchart.vercel.app/Nuyoahwjl/HUST-CS.svg?background=%23FFFFFF&axis=%23333333&line=%23e76060"/>
   </a>
 </div>
